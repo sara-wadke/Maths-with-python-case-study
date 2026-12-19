@@ -1,0 +1,54 @@
+CASE STUDY 4 – EASY VIVA QUESTIONS
+Name: Sara Wadke
+Roll No.: 41
+
+1. What is your project about?
+It predicts how many glasses of lassi may be sold using the day's maximum temperature.
+
+2. Why did you select this topic?
+Because temperature can affect demand for cold drinks, and the stall needs to plan curd and milk.
+
+3. What is the input?
+Daily maximum temperature in degree Celsius.
+
+4. What is the target?
+Number of glasses sold per day.
+
+5. What is linear regression?
+It is a method that predicts a numerical value using a straight line.
+
+6. What is the model equation?
+Predicted sales = -101.73 + 8.05 × temperature.
+
+7. What does the slope mean?
+For every 1°C increase in temperature, the model estimates about 8.05 more glasses sold on average.
+
+8. What is the bias column?
+It is a column of 1s added to the feature matrix to calculate the intercept.
+
+9. What is the Normal Equation?
+It is a direct mathematical method to calculate the best-fit weights.
+
+10. What is gradient descent?
+It is a method that updates weights step by step to reduce the loss.
+
+11. What is MSE?
+Mean Squared Error. It is the average of squared differences between actual and predicted sales.
+
+12. What is a residual?
+Actual sales minus predicted sales.
+
+13. What does correlation tell us?
+It tells us the strength and direction of the linear relationship between temperature and sales.
+
+14. Why did you use a Monte Carlo simulation?
+To estimate the chance that sales go above a selected number using repeated random trials.
+
+15. Is the data real?
+No. It is clearly labelled illustrative sample data because no real stall sales log was provided.
+
+16. What is your conclusion?
+In this sample, higher temperature is generally linked with higher lassi sales. The model can give a rough estimate for planning purchases.
+
+17. What are the limitations?
+Only temperature is used. Customer traffic, weekends, prices and promotions can also affect sales.

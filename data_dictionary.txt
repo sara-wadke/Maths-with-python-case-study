@@ -1,0 +1,14 @@
+CASE STUDY 4 – DATA DICTIONARY
+Name: Sara Wadke
+Roll No.: 41
+
+Dataset: lassi_sales_temperature_40_days.csv
+Note: 40 rows of illustrative sample data created for this educational project.
+
+Columns:
+1. day: Day number in the sample log (1 to 40).
+2. max_temperature_c: Daily maximum temperature in degrees Celsius.
+3. glasses_sold: Number of glasses sold on that day.
+
+Target: glasses_sold
+Input feature: max_temperature_c

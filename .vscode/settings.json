@@ -1,0 +1,7 @@
+{
+  "jupyter.askForKernelRestart": false,
+  "python.terminal.activateEnvironment": true,
+  "files.exclude": {
+    "**/.ipynb_checkpoints": true
+  }
+}

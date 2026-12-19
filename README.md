@@ -13,6 +13,8 @@ This folder is prepared to open and run in **Visual Studio Code (VS Code)**.
 - `Case_Study_4_Presentation_Sara_Wadke.pptx` – presentation.
 - `Viva_Questions_Easy_Answers.txt` – easy viva preparation.
 - `data_dictionary.txt` – explanation of dataset columns.
+
+
 - `plots/` – project graphs.
 
 ## Run the notebook in VS Code
